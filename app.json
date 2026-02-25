@@ -6,7 +6,7 @@
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "dark",
-    "newArchEnabled": true,
+    "newArchEnabled": false,
     "scheme": "smart-scanner",
     "splash": {
       "image": "./assets/splash-icon.png",
@@ -21,14 +21,14 @@
       }
     },
     "android": {
+      "package": "com.rohan432004.smartscanner",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#080818"
       },
       "permissions": [
         "android.permission.CAMERA"
-      ],
-      "edgeToEdgeEnabled": true
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png",
@@ -37,7 +37,7 @@
     "plugins": [
       "expo-router",
       [
-        "expo-barcode-scanner",
+        "expo-camera",
         {
           "cameraPermission": "Allow Smart Scanner to access your camera to scan barcodes."
         }
@@ -48,6 +48,12 @@
     ],
     "experiments": {
       "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "38ebf1fe-b91c-4d9f-8727-2b0ba1d5af7a"
+      }
     }
   }
 }
